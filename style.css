@@ -1,0 +1,113 @@
+/* 1. PENGATURAN DASAR WEBSITE */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+
+color: #333333;
+line-height: 1.6;
+}
+
+/* 2. HEADER WEBSITE */
+header {
+background-color: #0a6b17;
+color: white;
+text-align: center;
+padding: 30px;
+}
+/* 3. MENU NAVIGASI */
+nav {
+background-color: #333333;
+text-align: center;
+padding: 15px;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 10px;
+font-weight: bold;
+}
+nav a:hover {
+color: yellow;
+}
+/* 4. HALAMAN BERANDA */
+.hero {
+background-color: #aff1a6;
+text-align: center;
+
+padding: 50px 20px;
+}
+.hero h2 {
+color: #0e4916;
+margin-bottom: 10px;
+}
+/* 5. TOMBOL */
+.tombol {
+display: inline-block;
+background-color: #0a501b;
+color: white;
+padding: 10px 20px;
+margin-top: 20px;
+text-decoration: none;
+border-radius: 5px;
+}
+.tombol:hover {
+background-color: #45b172;
+}
+
+/* 6. BAGIAN MATERI */
+.materi {
+background-color: white;
+margin: 25px;
+padding: 25px;
+border-radius: 10px;
+}
+.materi h2 {
+color: #0c5817;
+margin-bottom: 15px;
+
+}
+.materi h3 {
+color: #444444;
+margin-bottom: 10px;
+}
+.materi ul {
+padding-left: 25px;
+}
+/* 7. KARTU PROFIL */
+.kartu-container {
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+}
+.kartu {
+background-color: #ebf7ee;
+border-left: 5px solid #0e7026;
+padding: 20px;
+flex: 1 1 180px;
+border-radius: 5px;
+}
+.kartu img {
+width: 100%;
+max-width: 180px;
+height: 180px;
+object-fit: cover;
+border-radius: 10px;
+}
+.kartu h3 {
+color: #118537;
+
+margin-top: 10px;
+}
+/* 8. FOOTER */
+
+footer {
+background-color: #333333;
+color: white;
+text-align: center;
+padding: 20px;
+}
